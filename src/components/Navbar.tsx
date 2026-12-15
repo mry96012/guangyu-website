@@ -10,6 +10,7 @@ const navLinks = [
   { href: "/services", label: "服務項目" },
   { href: "/cases",    label: "預約流程" },
   { href: "/faq",      label: "常見問題" },
+  { href: "/member",   label: "會員中心" },
 ];
 
 const LINE_ICON = (
