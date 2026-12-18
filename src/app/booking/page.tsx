@@ -1,11 +1,7 @@
-import type { Metadata } from "next";
-import BookingClient from "./BookingClient";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "預約諮詢 | 光宇方向命理研究所",
-  description: "填寫預約表單，選擇命理服務與諮詢主題，透過 LINE 快速確認預約細節。",
-};
-
-export default function BookingPage() {
-  return <BookingClient />;
+// 舊預約頁（/booking）停用（2026-12-19 決定）：頁面寫有固定服務時間、表單繞過 lin.ee 連結。改為導向服務項目，預約一律透過官方 LINE 按鈕。
+// 原 BookingClient.tsx 與 layout.tsx 已移除，要恢復可用 git 還原 2026-12-19 這次 commit。
+export default function Page() {
+  redirect("/services");
 }

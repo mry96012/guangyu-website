@@ -1,11 +1,7 @@
-import type { Metadata } from "next";
-import ContactClient from "./ContactClient";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "聯絡光宇方向 | 光宇方向命理研究所",
-  description: "有任何問題歡迎聯絡光宇方向命理研究所。透過官方 LINE 聯絡，由 Axel 本人回覆。",
-};
-
-export default function ContactPage() {
-  return <ContactClient />;
+// 舊聯絡頁（/contact）停用（2026-12-19 決定）：頁面寫有固定服務時間、表單繞過 lin.ee 連結。改為導向服務項目，預約一律透過官方 LINE 按鈕。
+// 原 ContactClient.tsx 與 layout.tsx 已移除，要恢復可用 git 還原 2026-12-19 這次 commit。
+export default function Page() {
+  redirect("/services");
 }

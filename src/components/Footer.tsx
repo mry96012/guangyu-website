@@ -92,7 +92,6 @@ export default function Footer() {
             <ul className="space-y-3">
               {[
                 { label: "LINE",   value: "官方 LINE 預約",  href: LINE_URL },
-                { label: "LINE ID", value: "@805rnmnn" },
               ].map((c) => (
                 <li key={c.label} className="flex items-start gap-2">
                   <span className="text-xs font-sans font-semibold mt-0.5 shrink-0" style={{ color: "#C89B5A", minWidth: "52px", opacity: 0.8 }}>{c.label}</span>

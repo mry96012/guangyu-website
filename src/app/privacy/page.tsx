@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 const LINE_URL = "https://lin.ee/QRKXhFn";
 const EFFECTIVE_DATE = "2025年1月1日";
-const LAST_UPDATED = "2026年11月16日（預覽稿，待 Axel 確認）";
+const LAST_UPDATED = "2026年12月19日";
 
 const sectionStyle = {
   background: "#FFFFFF",
@@ -166,9 +166,7 @@ export default function PrivacyPage() {
               <p className="font-sans" style={pStyle}>本研究所透過以下方式蒐集您的個人資料：</p>
               <ul className="list-none space-y-1 pl-4">
                 {[
-                  "您主動填寫預約表單",
                   "您透過 LINE 官方帳號傳送之訊息",
-                  "您使用本網站八字計算工具時輸入之出生資料（僅於您的裝置本地計算，不上傳儲存）",
                 ].map((item) => (
                   <li key={item} className="font-sans flex gap-2" style={liStyle}>
                     <span style={{ color: "#A67C3D", flexShrink: 0 }}>▸</span>
@@ -276,7 +274,7 @@ export default function PrivacyPage() {
               </p>
               <ul className="list-none space-y-3 pl-4">
                 {[
-                  { label: "LINE", value: "@805rnmnn", href: LINE_URL },
+                  { label: "LINE", value: "官方 LINE 預約", href: LINE_URL },
                 ].map((c) => (
                   <li key={c.label} className="font-sans flex gap-3 items-center">
                     <span className="text-xs font-semibold font-sans" style={{ color: "#A67C3D", minWidth: "40px" }}>{c.label}</span>

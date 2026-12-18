@@ -103,7 +103,6 @@ export default function FinalCTA() {
             </div>
             <div className="text-left">
               <p className="text-xs font-semibold font-sans" style={{ color: "#2B2622" }}>LINE 官方帳號</p>
-              <p className="text-xs font-sans mt-0.5" style={{ color: "#6E655A" }}>@805rnmnn</p>
               <p className="text-xs font-sans mt-0.5" style={{ color: "#8A5D0A" }}>以文字訊息預約</p>
             </div>
           </div>
